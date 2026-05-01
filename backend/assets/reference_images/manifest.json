@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "note": "Curated reference image library. The AI agent assigns one of these images to each storyboard scene. To swap in real photos, replace the .png files (keep the same filenames) — the manifest labels stay the same.",
+  "images": [
+    {
+      "id": 0,
+      "filename": "ref_000_intro.png",
+      "label": "Coach standing neutral pose, full body front view, hands relaxed at sides, calm expression — for hooks and intros"
+    },
+    {
+      "id": 1,
+      "filename": "ref_001_setup.png",
+      "label": "Coach in squat starting position, feet shoulder-width apart, arms at chest — for setup and demonstration scenes"
+    },
+    {
+      "id": 2,
+      "filename": "ref_002_mistake.png",
+      "label": "Coach demonstrating the common knee-valgus mistake at squat bottom, knees collapsing inward — for mistake scenes"
+    },
+    {
+      "id": 3,
+      "filename": "ref_003_correction.png",
+      "label": "Coach demonstrating correct knee tracking at squat bottom, knees aligned over toes — for correction scenes"
+    },
+    {
+      "id": 4,
+      "filename": "ref_004_takeaway.png",
+      "label": "Coach standing at finish, slight smile, arms relaxed — for takeaway and closing scenes"
+    }
+  ]
+}

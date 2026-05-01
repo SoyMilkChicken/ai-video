@@ -1,0 +1,21 @@
+{
+  "version": "1.38.5",
+  "project": "Coach Miao AI Content Studio",
+  "model_profile": "budget",
+  "models": {
+    "planning": "claude-haiku-4-5-20251001",
+    "execution": "claude-haiku-4-5-20251001",
+    "review": "claude-sonnet-4-6"
+  },
+  "settings": {
+    "auto_commit": true,
+    "research_enabled": false,
+    "parallel_execution": true,
+    "max_phases_per_milestone": 8
+  },
+  "hooks": {
+    "pre_plan": [],
+    "post_execute": [],
+    "post_milestone": []
+  }
+}
